@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Jiangban DSH Plugin",
+    "description": "点击左侧栏账号按钮直接打开设置；意见反馈位于通用设置版本号下方，退出登录位于账号与余额页余额卡片下方。",
+    "detail": "docs/DETAIL.md"
+  }
+}

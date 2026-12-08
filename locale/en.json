@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Jiangban DSH Plugin",
+    "description": "Clicking the sidebar account button opens Settings directly; feedback sits under the version row in General settings, and sign-out sits under the balance card in the account page.",
+    "detail": "docs/DETAIL.md"
+  }
+}
